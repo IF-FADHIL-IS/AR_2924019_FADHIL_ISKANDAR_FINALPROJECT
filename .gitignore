@@ -7,3 +7,15 @@
 *.csproj
 *.sln
 .vs/
+# Build Unity dan file cadangan
+Build/
+[Bb]uilds/
+
+# Cache sementara
+.utmp/
+
+# Dokumentasi UAS (belum diunggah)
+Dokumentasi_UAS_AR/
+
+# File solution Unity
+*.slnx
